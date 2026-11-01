@@ -1,14 +1,14 @@
 {
     "model_type": "TemporalFusionTransformer",
     "version": "v2.0-hpo-optimized",
-    "timestamp": "2026-10-01T10:33:12.168291",
+    "timestamp": "2026-11-01T10:51:05.823690",
     "config": {
-        "hidden_size": 32,
+        "hidden_size": 16,
         "attention_heads": 4,
         "dropout": 0.0
     },
     "metrics": {
-        "val_loss": 0.6190449805402044
+        "val_loss": 0.5956461970485858
     },
     "data_spec": {
         "num_features": 19,
